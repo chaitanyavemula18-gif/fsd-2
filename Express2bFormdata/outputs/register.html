@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>User Registration</title>
+    <style>
+        body {
+            background-color: black;
+        }
+        h2 {
+            color: white;
+        }
+        form {
+            background-color: black;
+            padding: 16px;
+            border: 1px solid yellow;
+            width: 300px;
+        }
+        label {
+            color: white;
+        }
+        input {
+            color: yellow;
+            background-color: black;
+        }
+        button {
+            color: black;
+            background-color: yellow;
+        }
+    </style>
+</head>
+<body>
+
+<h2>User Registration Form</h2>
+
+<form action="/register" method="POST">
+
+    <label>Name:</label><br>
+    <input type="text" name="name"><br><br>
+
+    <label>Email:</label><br>
+    <input type="email" name="email"><br><br>
+
+    <label>Age:</label><br>
+    <input type="number" name="age"><br><br>
+
+    <button type="submit">Submit</button>
+
+</form>
+
+</body>
+</html>

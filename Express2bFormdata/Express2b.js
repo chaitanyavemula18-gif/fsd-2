@@ -1,7 +1,9 @@
 const express = require('express');
+const path = require('path');
 const app = express();
 
 // Set EJS as view engine
+app.set('views', path.join(__dirname, 'views'));
 app.set('view engine', 'ejs');
 
 // Middleware to read form data
@@ -31,6 +33,6 @@ app.post('/register', (req, res) => {
 });
 
 // Start server
-app.listen(3000, () => {
-    console.log("Server running at http://localhost:3000");
+app.listen(3001, () => {
+    console.log("Server running at http://localhost:3001");
 });
